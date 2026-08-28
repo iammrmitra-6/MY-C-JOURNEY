@@ -1,0 +1,17 @@
+#include <stdio.h>
+#include <string.h>
+
+int main ()
+{
+    char str1[50],str2[50];
+
+    printf("enter a string");
+    scanf("%s",str1);
+    printf("enter a string");
+    scanf("%s",str2);
+    strcat(str1,str2);
+
+    printf("joined string = %s",str1);
+
+    return 0;
+}

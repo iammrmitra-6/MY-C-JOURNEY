@@ -1,17 +1,29 @@
 #include<stdio.h>
 int main()
 {
-    int n,i,c=0;
+    int n, i;
+    int isPrime = 1;
+
     printf("enter a number");
-    scanf("%d",&n);
-    for(i=1;i<n/2;i++)
+    scanf("%d", &n);
+
+    if (n < 2)
     {
-        if(n%i==0)
+        isPrime = 0;
+    }
+    else
+    {
+        for (i = 2; i * i <= n; i++)
         {
-            c++;
+            if (n % i == 0)
+            {
+                isPrime = 0;
+                break;
+            }
         }
     }
-    if(c==1)
+
+    if (isPrime)
     {
         printf("prime number");
     }
@@ -19,5 +31,6 @@ int main()
     {
         printf("not prime number");
     }
+
     return 0;
 }
